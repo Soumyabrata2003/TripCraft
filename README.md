@@ -22,7 +22,7 @@ This is the official implementation of **TripCraft**, a new benchmark for LLM dr
 We introduce TripCraft, a spatiotemporally coherent travel planning dataset that integrates real world constraints, including public transit schedules, event availability, diverse attraction categories, and user personas for enhanced personalization. To evaluate LLM generated plans beyond existing binary validation methods, we propose five continuous evaluation metrics, namely Temporal Meal Score, Temporal Attraction Score, Spatial Score, Ordering Score, and Persona Score which assess itinerary quality across multiple dimensions. 
 
 ## 🔓 Dataset Access
-To get access to our dataset and auxiliary databases, please send a request to AcadGrants@service.microsoft.com and cc to *shreya[at]iitbbs.ac.in*, *abhikjana[at]iitbbs.ac.in*, *gmanish[at]microsoft.com*, manishg.iitb[at]gmail.com and *chaudhurisoumyabrata[at]gmail.com*.
+To get access to our dataset and auxiliary databases, please send a request to AcadGrants@service.microsoft.com and cc to *shreya[at]iitbbs.ac.in*, *abhikjana[at]iitbbs.ac.in*, *gmanish[at]microsoft.com*, *manishg.iitb[at]gmail.com* and *chaudhurisoumyabrata[at]gmail.com*.
 
 **Note:**
 ```bash
